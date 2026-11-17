@@ -1,0 +1,417 @@
+{
+  "schema": 1,
+  "designs": [
+    {
+      "id": "industrial-loft-living",
+      "title": "Industrial Loft Living Room",
+      "category": "LIVING_ROOM",
+      "style": "Industrial Loft",
+      "summary": "Open-plan loft lounge with exposed brick, timber floors and steel accents.",
+      "description": "A relaxed loft living room built around a deep leather sofa and a reclaimed-wood coffee table. Two walls of exposed red brick are balanced by soft grey plaster, wide timber planks and a caged pendant that anchors the seating area.",
+      "heroImage": "designs/industrial-loft-living/hero.jpg",
+      "specs": [
+        {
+          "icon": "DIMENSIONS",
+          "label": "Dimensions",
+          "value": "6.0m x 5.0m x 3.0m"
+        },
+        {
+          "icon": "STYLE",
+          "label": "Design Style",
+          "value": "Industrial Loft"
+        },
+        {
+          "icon": "MATERIALS",
+          "label": "Primary Materials",
+          "value": "Red Brick, Timber Planks, Leather, Raw Steel"
+        },
+        {
+          "icon": "LIGHTING",
+          "label": "Lighting Setup",
+          "value": "Caged Pendant & Diffuse Daylight"
+        }
+      ],
+      "model": {
+        "path": "models/industrial-loft-living.glb",
+        "sizeBytes": 18015800,
+        "sha256": "855e40c8889cf1d679e69d080c94fadd47fb0ffd6a931ea66f4fc3faf541b252",
+        "version": 1,
+        "delivery": "DOWNLOAD"
+      },
+      "furniture": [
+        {
+          "name": "Sofa",
+          "description": "Deep three-seat sofa in worn leather with a solid timber base.",
+          "productUrl": "https://polyhaven.com/a/sofa_03",
+          "thumbnail": "designs/thumbs/sofa_03.png",
+          "position": [
+            0.2,
+            1.1989,
+            -1.7513
+          ]
+        },
+        {
+          "name": "Coffee Table",
+          "description": "Reclaimed-wood top on a riveted steel frame.",
+          "productUrl": "https://polyhaven.com/a/industrial_coffee_table",
+          "thumbnail": "designs/thumbs/industrial_coffee_table.png",
+          "position": [
+            0.2034,
+            0.7184,
+            -0.3
+          ]
+        },
+        {
+          "name": "Armchair",
+          "description": "Upholstered lounge armchair facing the sofa.",
+          "productUrl": "https://polyhaven.com/a/ArmChair_01",
+          "thumbnail": "designs/thumbs/ArmChair_01.png",
+          "position": [
+            -1.9344,
+            1.1447,
+            -0.2
+          ]
+        },
+        {
+          "name": "Shelving",
+          "description": "Open steel-frame shelving for books and display pieces.",
+          "productUrl": "https://polyhaven.com/a/steel_frame_shelves_02",
+          "thumbnail": "designs/thumbs/steel_frame_shelves_02.png",
+          "position": [
+            2.6,
+            2.2205,
+            -1
+          ]
+        },
+        {
+          "name": "Plant",
+          "description": "Large potted plant to soften the brick and steel.",
+          "productUrl": "https://polyhaven.com/a/potted_plant_02",
+          "thumbnail": "designs/thumbs/potted_plant_02.png",
+          "position": [
+            -2.4461,
+            0.9212,
+            -2.0916
+          ]
+        },
+        {
+          "name": "Pendant Lamp",
+          "description": "Caged industrial pendant above the coffee table.",
+          "productUrl": "https://polyhaven.com/a/hanging_industrial_lamp",
+          "thumbnail": "designs/thumbs/hanging_industrial_lamp.png",
+          "position": [
+            0.2,
+            1.5646,
+            -0.3
+          ]
+        },
+        {
+          "name": "Side Table",
+          "description": "Small round side table next to the sofa.",
+          "productUrl": "https://polyhaven.com/a/side_table_01",
+          "thumbnail": "designs/thumbs/side_table_01.png",
+          "position": [
+            -1.25,
+            0.6283,
+            -1.8
+          ]
+        }
+      ],
+      "credits": [
+        "ArmChair_01",
+        "hanging_industrial_lamp",
+        "industrial_coffee_table",
+        "potted_plant_02",
+        "side_table_01",
+        "sofa_03",
+        "steel_frame_shelves_02"
+      ]
+    },
+    {
+      "id": "modern-bed-room",
+      "title": "Modern Bed Room",
+      "category": "BED_ROOM",
+      "style": "Contemporary",
+      "summary": "Calm contemporary bedroom with warm oak and soft neutral textiles.",
+      "description": "A quiet bedroom in warm whites and taupe. A low oak platform bed with an upholstered headboard sits against a textured plaster feature wall, flanked by painted nightstands, with a reading corner and slim display shelving.",
+      "heroImage": "designs/modern-bed-room/hero.jpg",
+      "specs": [
+        {
+          "icon": "DIMENSIONS",
+          "label": "Dimensions",
+          "value": "5.0m x 4.6m x 2.9m"
+        },
+        {
+          "icon": "STYLE",
+          "label": "Design Style",
+          "value": "Contemporary"
+        },
+        {
+          "icon": "MATERIALS",
+          "label": "Primary Materials",
+          "value": "Oak Veneer, Linen, Textured Plaster, Laminate"
+        },
+        {
+          "icon": "LIGHTING",
+          "label": "Lighting Setup",
+          "value": "Soft Ambient Light & Bedside Accents"
+        }
+      ],
+      "model": {
+        "path": "models/modern-bed-room.glb",
+        "sizeBytes": 18887792,
+        "sha256": "df5ffda772e270a313cb0a527e13baca3cf358d65dd3e6c0949b36414e2cfd08",
+        "version": 1,
+        "delivery": "DOWNLOAD"
+      },
+      "furniture": [
+        {
+          "name": "Bed",
+          "description": "Low platform bed in worn oak with an upholstered headboard.",
+          "productUrl": null,
+          "thumbnail": null,
+          "position": [
+            0,
+            0.75,
+            -1
+          ]
+        },
+        {
+          "name": "Cushions",
+          "description": "Layered throw pillows in soft neutral tones.",
+          "productUrl": "https://polyhaven.com/a/throw_pillows_01",
+          "thumbnail": "designs/thumbs/throw_pillows_01.png",
+          "position": [
+            0.0062,
+            1.0481,
+            -1.8781
+          ]
+        },
+        {
+          "name": "Nightstand",
+          "description": "Painted wooden nightstand with a drawer.",
+          "productUrl": "https://polyhaven.com/a/painted_wooden_nightstand",
+          "thumbnail": "designs/thumbs/painted_wooden_nightstand.png",
+          "position": [
+            -1.2511,
+            0.6955,
+            -1.9949
+          ]
+        },
+        {
+          "name": "Nightstand Right",
+          "description": "Matching nightstand on the right.",
+          "productUrl": "https://polyhaven.com/a/painted_wooden_nightstand",
+          "thumbnail": "designs/thumbs/painted_wooden_nightstand.png",
+          "position": [
+            1.2489,
+            0.6955,
+            -1.9949
+          ]
+        },
+        {
+          "name": "Plant",
+          "description": "Tall indoor plant in a ceramic pot.",
+          "productUrl": "https://polyhaven.com/a/potted_plant_01",
+          "thumbnail": "designs/thumbs/potted_plant_01.png",
+          "position": [
+            1.9553,
+            1.4165,
+            1.5531
+          ]
+        },
+        {
+          "name": "Reading Chair",
+          "description": "Modern armchair for a reading corner.",
+          "productUrl": "https://polyhaven.com/a/modern_arm_chair_01",
+          "thumbnail": "designs/thumbs/modern_arm_chair_01.png",
+          "position": [
+            -1.8105,
+            1.1032,
+            1.2557
+          ]
+        },
+        {
+          "name": "Display Shelves",
+          "description": "Slim wooden display shelves.",
+          "productUrl": "https://polyhaven.com/a/wooden_display_shelves_01",
+          "thumbnail": "designs/thumbs/wooden_display_shelves_01.png",
+          "position": [
+            2.3,
+            1.6366,
+            -0.6
+          ]
+        }
+      ],
+      "credits": [
+        "modern_arm_chair_01",
+        "painted_wooden_nightstand",
+        "potted_plant_01",
+        "throw_pillows_01",
+        "wooden_display_shelves_01"
+      ]
+    },
+    {
+      "id": "focus-workspace",
+      "title": "Focus Studio Workspace",
+      "category": "WORKSPACE",
+      "style": "Minimalist Modern",
+      "summary": "Shared studio with steel desks, concrete panelling and a lounge corner. High-detail model (~100 MB).",
+      "description": "A three-desk studio designed for concentrated work. Powder-coated steel desks face a concrete-panel feature wall, task lamps give focused light, and a mid-century lounge chair offers a place to step away. This is a production-sized model with lossless textures.",
+      "heroImage": "designs/focus-workspace/hero.jpg",
+      "specs": [
+        {
+          "icon": "DIMENSIONS",
+          "label": "Dimensions",
+          "value": "6.4m x 5.2m x 3.0m"
+        },
+        {
+          "icon": "STYLE",
+          "label": "Design Style",
+          "value": "Minimalist Modern"
+        },
+        {
+          "icon": "MATERIALS",
+          "label": "Primary Materials",
+          "value": "Powder-coated Steel, Concrete Panels, Herringbone Parquet"
+        },
+        {
+          "icon": "LIGHTING",
+          "label": "Lighting Setup",
+          "value": "Task Lamps & Opal Glass Pendant"
+        }
+      ],
+      "model": {
+        "path": "models/focus-workspace.glb",
+        "sizeBytes": 109259600,
+        "sha256": "32c42c69b3ff760469e51d6caacc615f5da10d65981e53dd5de55914c9c2c40a",
+        "version": 1,
+        "delivery": "DOWNLOAD"
+      },
+      "furniture": [
+        {
+          "name": "Desk",
+          "description": "Powder-coated steel desk with a generous work surface.",
+          "productUrl": "https://polyhaven.com/a/metal_office_desk",
+          "thumbnail": "designs/thumbs/metal_office_desk.png",
+          "position": [
+            -1,
+            0.8675,
+            -1.9045
+          ]
+        },
+        {
+          "name": "Chair",
+          "description": "Bent-ply task chair.",
+          "productUrl": "https://polyhaven.com/a/SchoolChair_01",
+          "thumbnail": "designs/thumbs/SchoolChair_01.png",
+          "position": [
+            -1,
+            1.0843,
+            -1.25
+          ]
+        },
+        {
+          "name": "Desk Lamp",
+          "description": "Articulated task lamp for focused lighting.",
+          "productUrl": "https://polyhaven.com/a/desk_lamp_arm_01",
+          "thumbnail": "designs/thumbs/desk_lamp_arm_01.png",
+          "position": [
+            -1.487,
+            1.6446,
+            -2.1657
+          ]
+        },
+        {
+          "name": "Cabinet",
+          "description": "Open steel shelving used as a storage cabinet.",
+          "productUrl": "https://polyhaven.com/a/steel_frame_shelves_02",
+          "thumbnail": "designs/thumbs/steel_frame_shelves_02.png",
+          "position": [
+            2.9,
+            2.2205,
+            -0.2
+          ]
+        },
+        {
+          "name": "Lounge Chair",
+          "description": "Mid-century lounge chair for breaks.",
+          "productUrl": "https://polyhaven.com/a/mid_century_lounge_chair",
+          "thumbnail": "designs/thumbs/mid_century_lounge_chair.png",
+          "position": [
+            -2.2468,
+            1.2491,
+            1.3468
+          ]
+        },
+        {
+          "name": "Round Table",
+          "description": "Low round coffee table.",
+          "productUrl": "https://polyhaven.com/a/coffee_table_round_01",
+          "thumbnail": "designs/thumbs/coffee_table_round_01.png",
+          "position": [
+            -1.3,
+            0.5696,
+            1.6
+          ]
+        },
+        {
+          "name": "Plant",
+          "description": "Tall potted plant in the corner.",
+          "productUrl": "https://polyhaven.com/a/potted_plant_01",
+          "thumbnail": "designs/thumbs/potted_plant_01.png",
+          "position": [
+            2.6553,
+            1.4165,
+            2.0531
+          ]
+        },
+        {
+          "name": "Ceiling Lamp",
+          "description": "Modern pendant above the desks.",
+          "productUrl": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+          "thumbnail": "designs/thumbs/modern_ceiling_lamp_01.png",
+          "position": [
+            0.1,
+            1.9684,
+            -1.5985
+          ]
+        },
+        {
+          "name": "Artwork",
+          "description": "Framed print on the concrete wall.",
+          "productUrl": "https://polyhaven.com/a/hanging_picture_frame_02",
+          "thumbnail": "designs/thumbs/hanging_picture_frame_02.png",
+          "position": [
+            0.1003,
+            2.0014,
+            -2.5614
+          ]
+        },
+        {
+          "name": "Drawer Cabinet",
+          "description": "Wooden drawer cabinet for documents.",
+          "productUrl": "https://polyhaven.com/a/drawer_cabinet",
+          "thumbnail": "designs/thumbs/drawer_cabinet.png",
+          "position": [
+            -2.9536,
+            1.9613,
+            -0.7
+          ]
+        }
+      ],
+      "credits": [
+        "SchoolChair_01",
+        "coffee_table_round_01",
+        "desk_lamp_arm_01",
+        "drawer_cabinet",
+        "hanging_picture_frame_02",
+        "metal_office_desk",
+        "mid_century_lounge_chair",
+        "modern_ceiling_lamp_01",
+        "potted_plant_01",
+        "steel_frame_shelves_02"
+      ]
+    }
+  ]
+}

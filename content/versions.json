@@ -1,0 +1,14 @@
+{
+  "industrial-loft-living": {
+    "version": 1,
+    "sha256": "855e40c8889cf1d679e69d080c94fadd47fb0ffd6a931ea66f4fc3faf541b252"
+  },
+  "modern-bed-room": {
+    "version": 1,
+    "sha256": "df5ffda772e270a313cb0a527e13baca3cf358d65dd3e6c0949b36414e2cfd08"
+  },
+  "focus-workspace": {
+    "version": 1,
+    "sha256": "32c42c69b3ff760469e51d6caacc615f5da10d65981e53dd5de55914c9c2c40a"
+  }
+}

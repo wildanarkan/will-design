@@ -1,0 +1,44 @@
+[
+  {
+    "id": "industrial-loft-living",
+    "title": "Industrial Loft Living Room",
+    "category": "LIVING_ROOM",
+    "style": "Industrial Loft",
+    "summary": "Open-plan loft lounge with exposed brick, timber floors and steel accents.",
+    "description": "A relaxed loft living room built around a deep leather sofa and a reclaimed-wood coffee table. Two walls of exposed red brick are balanced by soft grey plaster, wide timber planks and a caged pendant that anchors the seating area.",
+    "specs": [
+      { "icon": "DIMENSIONS", "label": "Dimensions", "value": "6.0m x 5.0m x 3.0m" },
+      { "icon": "STYLE", "label": "Design Style", "value": "Industrial Loft" },
+      { "icon": "MATERIALS", "label": "Primary Materials", "value": "Red Brick, Timber Planks, Leather, Raw Steel" },
+      { "icon": "LIGHTING", "label": "Lighting Setup", "value": "Caged Pendant & Diffuse Daylight" }
+    ]
+  },
+  {
+    "id": "modern-bed-room",
+    "title": "Modern Bed Room",
+    "category": "BED_ROOM",
+    "style": "Contemporary",
+    "summary": "Calm contemporary bedroom with warm oak and soft neutral textiles.",
+    "description": "A quiet bedroom in warm whites and taupe. A low oak platform bed with an upholstered headboard sits against a textured plaster feature wall, flanked by painted nightstands, with a reading corner and slim display shelving.",
+    "specs": [
+      { "icon": "DIMENSIONS", "label": "Dimensions", "value": "5.0m x 4.6m x 2.9m" },
+      { "icon": "STYLE", "label": "Design Style", "value": "Contemporary" },
+      { "icon": "MATERIALS", "label": "Primary Materials", "value": "Oak Veneer, Linen, Textured Plaster, Laminate" },
+      { "icon": "LIGHTING", "label": "Lighting Setup", "value": "Soft Ambient Light & Bedside Accents" }
+    ]
+  },
+  {
+    "id": "focus-workspace",
+    "title": "Focus Studio Workspace",
+    "category": "WORKSPACE",
+    "style": "Minimalist Modern",
+    "summary": "Shared studio with steel desks, concrete panelling and a lounge corner. High-detail model (~100 MB).",
+    "description": "A three-desk studio designed for concentrated work. Powder-coated steel desks face a concrete-panel feature wall, task lamps give focused light, and a mid-century lounge chair offers a place to step away. This is a production-sized model with lossless textures.",
+    "specs": [
+      { "icon": "DIMENSIONS", "label": "Dimensions", "value": "6.4m x 5.2m x 3.0m" },
+      { "icon": "STYLE", "label": "Design Style", "value": "Minimalist Modern" },
+      { "icon": "MATERIALS", "label": "Primary Materials", "value": "Powder-coated Steel, Concrete Panels, Herringbone Parquet" },
+      { "icon": "LIGHTING", "label": "Lighting Setup", "value": "Task Lamps & Opal Glass Pendant" }
+    ]
+  }
+]
