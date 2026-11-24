@@ -32,7 +32,7 @@
         }
       ],
       "model": {
-        "path": "models/industrial-loft-living.glb",
+        "path": "https://github.com/wildanarkan/will-design-content/releases/download/content-v1/industrial-loft-living.glb",
         "sizeBytes": 18015800,
         "sha256": "855e40c8889cf1d679e69d080c94fadd47fb0ffd6a931ea66f4fc3faf541b252",
         "version": 1,
@@ -158,7 +158,7 @@
         }
       ],
       "model": {
-        "path": "models/modern-bed-room.glb",
+        "path": "https://github.com/wildanarkan/will-design-content/releases/download/content-v1/modern-bed-room.glb",
         "sizeBytes": 18887792,
         "sha256": "df5ffda772e270a313cb0a527e13baca3cf358d65dd3e6c0949b36414e2cfd08",
         "version": 1,
@@ -282,7 +282,7 @@
         }
       ],
       "model": {
-        "path": "models/focus-workspace.glb",
+        "path": "https://github.com/wildanarkan/will-design-content/releases/download/content-v1/focus-workspace.glb",
         "sizeBytes": 109259600,
         "sha256": "32c42c69b3ff760469e51d6caacc615f5da10d65981e53dd5de55914c9c2c40a",
         "version": 1,

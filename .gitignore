@@ -12,3 +12,4 @@ captures/
 
 # Screenshots of the third-party reference app: kept locally for analysis, not distributed.
 /reference/frames/
+/content/release/

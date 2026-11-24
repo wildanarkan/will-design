@@ -31,7 +31,7 @@ adb reverse tcp:8787 tcp:8787
 ./gradlew :app:installDebug
 ```
 
-The app ships with the catalog bundled (it works offline for browsing). 3D models are downloaded from `CONTENT_BASE_URL` (default `http://127.0.0.1:8787/`, which reaches the PC through `adb reverse`).
+The app ships with the catalog bundled (it works offline for browsing). By default the catalog and 3D models come from the public content repo [wildanarkan/will-design-content](https://github.com/wildanarkan/will-design-content/releases) (GitHub Releases, HTTPS, Range-capable), so downloads work over any network. To use the local dev server instead, build with `-PcontentBaseUrl=http://127.0.0.1:8787/`, run `node tools/server/server.mjs` and `adb reverse tcp:8787 tcp:8787`.
 
 `node tools/server/server.mjs --throttle-kbps 300` simulates a slow connection, so progress and resume are easy to watch.
 
@@ -61,12 +61,12 @@ Device test results are in [`docs/TEST_REPORT.md`](docs/TEST_REPORT.md).
 
 | What | Where |
 |---|---|
-| Content server URL, cache size limit (default 1 GB) | `core/config/build.gradle.kts` (`CONTENT_BASE_URL`, `MODEL_CACHE_LIMIT_BYTES`) |
+| Content server URL (Gradle property `contentBaseUrl`), cache size limit (default 1 GB) | `core/config/build.gradle.kts` |
 | Cleartext HTTP allowed only for `127.0.0.1` / `localhost` | `app/src/main/res/xml/network_security_config.xml` |
 | Library versions | `gradle/libs.versions.toml` (Filament pinned to **1.71.6**; see the architecture doc §6) |
 | Build workarounds (KSP / Gradle) | `gradle.properties`, plus the `verifyHiltViewModels*` guard in `app/build.gradle.kts` |
 
-For production, host `tools/server/www/` (catalog + models) on any HTTPS static host that supports Range requests and ETags (S3/CloudFront, GCS, nginx), and set `CONTENT_BASE_URL` to it.
+**Publishing new content:** run `node content/publish.mjs --model-base https://github.com/wildanarkan/will-design-content/releases/download/<tag>/`, then upload `content/release/*` as release `<tag>` with `gh release create`. Apps pick up the new catalog from `releases/latest` without an update, and model versions bump automatically when a GLB changes. Any other HTTPS host with Range and ETag support works the same way.
 
 ## Content pipeline (CC0)
 
