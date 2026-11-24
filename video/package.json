@@ -1,0 +1,30 @@
+{
+  "name": "will-design-promo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Will Design 9:16 promo video (Remotion)",
+  "scripts": {
+    "fetch-assets": "node scripts/fetch-assets.mjs",
+    "studio": "remotion studio",
+    "render": "remotion render WillDesignPromo out/will-design-promo-9x16.mp4 --codec=h264 --crf=18 --gl=angle",
+    "still": "remotion still WillDesignPromo out/thumbnail.png --frame=60 --gl=angle",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.6",
+    "@react-three/fiber": "^9.4.0",
+    "@remotion/cli": "^4.0.546",
+    "@remotion/fonts": "^4.0.546",
+    "@remotion/three": "^4.0.546",
+    "@remotion/transitions": "^4.0.546",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "^4.0.546",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/three": "^0.180.0",
+    "typescript": "^5.9.3"
+  }
+}
