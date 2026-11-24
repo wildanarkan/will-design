@@ -6,7 +6,7 @@ The 3D showcase renders the **real GLB models** from the content release with th
 | | |
 |---|---|
 | Composition | `WillDesignPromo` |
-| Format | 1080 × 1920 (9:16), 30 fps, 900 frames (30 s), H.264 MP4, no audio |
+| Format | 1080 × 1920 (9:16), 30 fps, 900 frames (30 s), H.264 MP4 + AAC stereo audio (original, synthesised) |
 | Output | [`out/will-design-promo-9x16.mp4`](out/will-design-promo-9x16.mp4), [`out/thumbnail.png`](out/thumbnail.png) |
 
 ## Storyboard
@@ -35,6 +35,18 @@ come from `core/designsystem` (`Color.kt`, `montserrat.ttf`).
 - downloads the three GLBs from the URLs in `catalog.json`
   (GitHub Releases, `wildanarkan/will-design-content`, tag `content-v1`, ~146 MB in total) and verifies each SHA-256.
   Pass ids to fetch only some: `npm run fetch-assets -- modern-bed-room`.
+
+## Sound
+
+`scripts/make-audio.mjs` (run by `npm run fetch-assets`, or on its own with `node scripts/make-audio.mjs`) writes
+`public/audio/`:
+
+- `music.wav`: 30 s original track in D major at 100 BPM. Warm detuned pad (Dmaj9 → Bm9 → Gmaj9 → A6/9 → Dmaj9 → Gmaj9 → D),
+  sidechained sub bass, soft kick, shaker and snaps, and a pluck arpeggio with ping-pong delay. Its sections follow the
+  scenes: pad swell for the hook, a light pulse for the problem scene, the full groove for the 3D showcase and
+  features, then a bell motif and fade for the outro.
+- SFX: `whoosh`, `swish`, `pop`, `tick`, `chime`, `riser` and `boom`. Each is cued on the frame where its visual lands,
+  in `src/Soundtrack.tsx`: scene cuts, headline lines, spec cards, phone rotation and the logo.
 
 ## Preview
 
@@ -69,5 +81,6 @@ See [`../ATTRIBUTION.md`](../ATTRIBUTION.md).
 - **Font:** [Montserrat](https://github.com/JulietaUla/Montserrat), SIL Open Font License 1.1
   (`core/designsystem/OFL-Montserrat.txt`).
 - **Logo mark, layout and motion:** original, part of this repository.
-- **Audio:** none. No licence-clear music file exists in the repo, so the video ships silent; add a track with
-  `<Audio src={staticFile(...)} />` in `src/WillDesignPromo.tsx` if you have one.
+- **Audio:** original. The music and every sound effect are synthesised from code by `scripts/make-audio.mjs`
+  (oscillators, filtered seeded noise, a simple reverb): no samples, loops or downloaded audio, so there is
+  nothing third-party to license. The output is deterministic.

@@ -60,3 +60,6 @@ for (const d of catalog.designs) {
   renameSync(tmp, out);
   console.log(`✓ ${d.id}`);
 }
+
+// Original soundtrack + SFX, synthesised locally (no downloads).
+await import('./make-audio.mjs');

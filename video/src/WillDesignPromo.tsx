@@ -10,6 +10,7 @@ import {Hook} from './scenes/Hook';
 import {Outro, OUTRO_FRAMES} from './scenes/Outro';
 import {Problem} from './scenes/Problem';
 import {Showcase, SHOWCASE_FRAMES} from './scenes/Showcase';
+import {Soundtrack} from './Soundtrack';
 
 const T = 16; // scene transition length
 export const HOOK_FRAMES = 106;
@@ -42,6 +43,7 @@ export const WillDesignPromo: React.FC = () => (
         <Outro />
       </TransitionSeries.Sequence>
     </TransitionSeries>
+    <Soundtrack durationInFrames={PROMO_FRAMES} />
     <Vignette strength={0.14} />
     <Grain opacity={0.08} />
   </AbsoluteFill>
